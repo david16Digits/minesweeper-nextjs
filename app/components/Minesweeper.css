@@ -1,0 +1,144 @@
+.minesweeper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 400px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background: #e0e0e0;
+  border-radius: 8px;
+}
+
+.info {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.reset-btn {
+  padding: 8px 16px;
+  font-size: 16px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.reset-btn:hover {
+  background: #45a049;
+}
+
+.message {
+  margin-bottom: 15px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.message.win {
+  background: #4CAF50;
+  color: white;
+}
+
+.message.lose {
+  background: #f44336;
+  color: white;
+}
+
+.board {
+  display: inline-block;
+  border: 3px solid #999;
+  background: #bdbdbd;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 35px;
+  height: 35px;
+  border: 2px outset #999;
+  background: #c0c0c0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.1s;
+}
+
+.cell:hover:not(.revealed) {
+  background: #d0d0d0;
+}
+
+.cell:active:not(.revealed) {
+  border-style: inset;
+}
+
+.cell.revealed {
+  border: 1px solid #999;
+  background: #e0e0e0;
+  cursor: default;
+}
+
+.cell.mine {
+  background: #ff6b6b;
+}
+
+.cell.number-1 {
+  color: blue;
+}
+
+.cell.number-2 {
+  color: green;
+}
+
+.cell.number-3 {
+  color: red;
+}
+
+.cell.number-4 {
+  color: darkblue;
+}
+
+.cell.number-5 {
+  color: darkred;
+}
+
+.cell.number-6 {
+  color: darkcyan;
+}
+
+.cell.number-7 {
+  color: black;
+}
+
+.cell.number-8 {
+  color: gray;
+}
+
+.instructions {
+  margin-top: 20px;
+  text-align: center;
+  color: #666;
+}
+
+.instructions p {
+  margin: 5px 0;
+  font-size: 14px;
+}
